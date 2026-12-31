@@ -4,8 +4,8 @@
   { "type": "assert", "selector": "#themeToggle", "property": "aria-pressed", "equals": "false" },
   { "type": "click", "selector": "#themeToggle" },
   { "type": "assert", "selector": "#themeToggle", "property": "aria-pressed", "equals": "true" },
-  { "type": "click", "selector": "[data-service=\"combo\"]" },
-  { "type": "assert", "selector": "#serviceSelect", "property": "value", "equals": "combo" },
+  { "type": "click", "selector": "[data-service=\"beardTint\"]" },
+  { "type": "assert", "selector": "#serviceSelect", "property": "value", "equals": "beardTint" },
   { "type": "click", "selector": "#bookingForm .form-submit" },
   { "type": "assert", "selector": "#nameInput", "property": "aria-invalid", "equals": "true" },
   { "type": "assert", "selector": "#phoneInput", "property": "aria-invalid", "equals": "true" },
@@ -19,7 +19,8 @@
   { "type": "click", "selector": "#privacyDone" },
   { "type": "click", "selector": "#consent" },
   { "type": "click", "selector": "#bookingForm .form-submit" },
-  { "type": "assert", "selector": "#confirmService", "property": "text", "equals": "Комплекс «Стрижка + Борода»" },
+  { "type": "assert", "selector": "#confirmService", "property": "text", "equals": "Тонирование бороды" },
+  { "type": "assert", "selector": "#confirmPrice", "property": "text", "equals": "700 ₽" },
   { "type": "assert", "selector": "#confirmName", "property": "text", "equals": "Иван" },
   { "type": "click", "selector": "#editBooking" }
 ]

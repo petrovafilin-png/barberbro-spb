@@ -863,14 +863,6 @@ h2 {
   letter-spacing: -.05em;
   white-space: nowrap;
 }
-.price-card-value span {
-  margin-right: 4px;
-  font-family: 'Onest', sans-serif;
-  font-size: .38em;
-  font-weight: 600;
-  letter-spacing: 0;
-  vertical-align: .35em;
-}
 .price-card-text {
   margin-bottom: 22px;
   color: rgba(255, 248, 238, .85);
@@ -973,13 +965,6 @@ h2 {
   letter-spacing: -.04em;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
-}
-.price-value small {
-  color: var(--muted);
-  font-family: 'Onest', sans-serif;
-  font-size: .52em;
-  font-weight: 600;
-  letter-spacing: 0;
 }
 .price-go {
   display: inline-flex;

@@ -15,11 +15,12 @@
   const WHATSAPP_PHONE = '79995294729';
 
   const SERVICES = {
-    haircut: { name: 'Мужская стрижка', from: 500 },
-    kids: { name: 'Детская стрижка', from: 400 },
-    machine: { name: 'Стрижка машинкой', from: 350 },
-    beard: { name: 'Моделирование бороды и усов', from: 400 },
-    combo: { name: 'Комплекс «Стрижка + Борода»', from: 800 }
+    haircut: { name: 'Мужская стрижка', price: 1000 },
+    kids: { name: 'Детская стрижка', price: 900 },
+    machine: { name: 'Стрижка машинкой', price: 800 },
+    shaved: { name: 'Стрижка налысо', price: 600 },
+    beard: { name: 'Оформление бороды', price: 1000 },
+    beardTint: { name: 'Тонирование бороды', price: 700 }
   };
   const MASTERS = { any: 'Любой мастер', farxod: 'Фарход', aziz: 'Азиз' };
   const WEEKDAYS_SHORT = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
@@ -29,6 +30,7 @@
 
   const pad2 = (value) => String(value).padStart(2, '0');
   const formatMinutes = (minutes) => `${pad2(Math.floor(minutes / 60))}:${pad2(minutes % 60)}`;
+  const formatPrice = (value) => new Intl.NumberFormat('ru-RU').format(value);
 
   /* ---------- Тема ---------- */
 
@@ -281,7 +283,7 @@
   function updateServiceHint() {
     if (!serviceSelect || !serviceHint) return;
     const service = SERVICES[serviceSelect.value] || SERVICES.haircut;
-    serviceHint.textContent = `Стартовая цена — от ${service.from} ₽. Точную стоимость мастер назовёт до начала.`;
+    serviceHint.textContent = `Цена услуги — ${formatPrice(service.price)} ₽. Актуальный прайс — из карточки 2ГИС.`;
   }
 
   if (serviceSelect) {
@@ -448,11 +450,11 @@
     $('#confirmTime').textContent = timeValue || '—';
     $('#confirmName').textContent = name;
     $('#confirmPhone').textContent = phone;
-    $('#confirmPrice').textContent = `от ${service.from} ₽`;
+    $('#confirmPrice').textContent = `${formatPrice(service.price)} ₽`;
 
     const message = [
       'Здравствуйте! Хочу записаться в BarberBro.',
-      `Услуга: ${service.name} (от ${service.from} ₽)`,
+      `Услуга: ${service.name} (${formatPrice(service.price)} ₽)`,
       `Мастер: ${master}`,
       `Дата: ${datePretty}`,
       `Время: ${timeValue}`,
