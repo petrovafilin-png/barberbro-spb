@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BarberBro — барбершоп на Юго-Западе Санкт-Петербурга | Стрижки от 500 ₽</title>
+  <meta name="description" content="BarberBro — барбершоп в ТЦ «Юго-Запад» на проспекте Маршала Жукова, 35, корп. 1. Мужские и детские стрижки, моделирование бороды и усов. Онлайн-запись, ежедневно 11:00–21:00.">
+  <meta name="theme-color" content="#F2EBDD">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="BarberBro — форма. Борода. Характер.">
+  <meta property="og:description" content="Районный барбершоп на Юго-Западе Санкт-Петербурга. Стрижки от 500 ₽, ежедневно 11:00–21:00. Онлайн-запись на сайте.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2317130F'/%3E%3CclipPath id='c'%3E%3Crect x='20' y='12' width='24' height='40' rx='12'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23c)'%3E%3Crect x='20' y='12' width='24' height='40' fill='%23FFF8EC'/%3E%3Cpath d='M4 48L30 8h12L16 48zM30 56L56 16h12L42 56z' fill='%23C64720'/%3E%3Cpath d='M16 64L42 24h12L30 64zM42 72L68 32h12L54 72z' fill='%231F478C'/%3E%3C/g%3E%3Crect x='17' y='8' width='30' height='8' rx='4' fill='%23FFF8EC'/%3E%3Crect x='17' y='48' width='30' height='8' rx='4' fill='%23FFF8EC'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        theme = localStorage.getItem('barberbro-theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch (e) {}
+      document.documentElement.setAttribute('data-theme', theme === 'dark' ? 'dark' : 'light');
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "BarberBro",
+    "description": "Барбершоп на Юго-Западе Санкт-Петербурга: мужские и детские стрижки, моделирование бороды и усов.",
+    "telephone": "+7-999-529-47-29",
+    "priceRange": "от 500 ₽",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "проспект Маршала Жукова, 35, корп. 1, ТЦ «Юго-Запад», 1 этаж",
+      "addressLocality": "Санкт-Петербург",
+      "addressRegion": "Санкт-Петербург",
+      "postalCode": "198332",
+      "addressCountry": "RU"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 59.855931, "longitude": 30.224654 },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "11:00",
+      "closes": "21:00"
+    }],
+    "sameAs": ["https://vk.ru/1barberbro", "https://2gis.ru/spb/firm/70000001054946444"],
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Бесплатный Wi-Fi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Кофе и чай", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Уютная зона ожидания", "value": true }
+    ],
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Мужская стрижка" }, "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "RUB", "minPrice": 500 } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Детская стрижка" }, "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "RUB", "minPrice": 400 } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Стрижка машинкой" }, "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "RUB", "minPrice": 350 } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Моделирование бороды и усов" }, "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "RUB", "minPrice": 400 } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Комплекс «Стрижка + Борода»" }, "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "RUB", "minPrice": 800 } }
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="BarberBro — на главную">
+        <span class="logo-pole" aria-hidden="true"></span>
+        <span class="logo-text">BARBER<span>BRO</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги и цены</a>
+        <a href="#about">Атмосфера</a>
+        <a href="#booking">Онлайн-запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false" title="Тёмная тема">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-cta" href="#booking">Записаться</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация">
+      <a href="#services">Услуги и цены</a>
+      <a href="#about">Атмосфера</a>
+      <a href="#booking">Онлайн-запись</a>
+      <a href="#contacts">Контакты</a>
+      <div class="mobile-nav-footer">
+        <a class="btn btn-primary btn-block" href="#booking">Записаться онлайн</a>
+        <a class="mobile-phone" href="tel:+79995294729">+7 999 529-47-29</a>
+        <p>Ежедневно 11:00–21:00</p>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span class="status"><span class="status-dot" aria-hidden="true"></span><span class="js-open-status">Ежедневно 11:00–21:00</span></span>
+            <span class="kicker-sep" aria-hidden="true"></span>
+            <span>ТЦ «Юго-Запад» · 1 этаж</span>
+          </div>
+          <h1 class="hero-title" id="heroTitle"><span>Форма.</span><span>Борода.</span><span class="accent">Характер.</span></h1>
+          <p class="hero-lead">Мужские и детские стрижки, моделирование бороды и усов на Юго-Западе. Без пафоса и лишних слов — от 500 ₽.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#booking">Записаться онлайн
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#services">Услуги и цены</a>
+          </div>
+          <div class="hero-proof">
+            <a class="hero-address" href="#contacts">
+              <span class="hero-pin" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <span><strong>пр. Маршала Жукова, 35, к. 1</strong><small>ТЦ «Юго-Запад», 1 этаж · 5 минут от метро</small></span>
+            </a>
+            <a class="hero-rating" href="https://2gis.ru/spb/firm/70000001054946444" target="_blank" rel="noopener noreferrer" aria-label="BarberBro на 2ГИС: рейтинг 4,4, 25 оценок">
+              <strong>4,4</strong>
+              <span><b>на 2ГИС</b><small>25 оценок</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Фотография работы мастера BarberBro">
+          <span class="hero-word" aria-hidden="true">BRO</span>
+          <div class="hero-stack">
+            <div class="hero-frame" aria-hidden="true"></div>
+            <figure class="hero-photo">
+              <img src="assets/img/hero-cut.jpg" alt="Мастер BarberBro: мужская стрижка с плавным переходом и оформленная борода" width="1100" height="1467" fetchpriority="high">
+              <figcaption class="hero-photo-caption">Юго-Запад · Санкт-Петербург</figcaption>
+            </figure>
+            <div class="price-sticker" aria-hidden="true">
+              <small>мужская стрижка</small>
+              <strong>от 500 ₽</strong>
+            </div>
+            <div class="round-badge" aria-hidden="true">
+              <svg class="round-badge-svg" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="57" fill="var(--surface)" stroke="var(--ink)" stroke-width="2"/>
+                <circle cx="60" cy="60" r="33" fill="var(--accent)" stroke="var(--ink)" stroke-width="2"/>
+                <g class="round-badge-spin">
+                  <defs><path id="badgeCirclePath" d="M 60,60 m -45,0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0"/></defs>
+                  <text class="round-badge-label"><textPath href="#badgeCirclePath" startOffset="0" textLength="282" lengthAdjust="spacing">BARBERBRO • СТРИЖКА • БОРОДА • СПБ • </textPath></text>
+                </g>
+              </svg>
+              <svg class="round-badge-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="8" cy="23" r="4"/><circle cx="24" cy="23" r="4"/><path d="M11 20L24 4M21 20L8 4M14 14l4 4"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Мужские стрижки</span><i></i><span>Детские стрижки</span><i></i><span>Борода и усы</span><i></i><span>От 500 ₽</span><i></i><span>Юго-Запад</span><i></i><span>Ежедневно 11:00–21:00</span><i></i>
+        </div>
+        <div class="ticker-group">
+          <span>Мужские стрижки</span><i></i><span>Детские стрижки</span><i></i><span>Борода и усы</span><i></i><span>От 500 ₽</span><i></i><span>Юго-Запад</span><i></i><span>Ежедневно 11:00–21:00</span><i></i>
+        </div>
+      </div>
+    </div>
+
+    <section class="section services" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span></span>Услуги и цены</p>
+            <h2 id="servicesTitle">Прайс без<br>мелкого шрифта</h2>
+          </div>
+          <p class="section-lead">Пять понятных услуг, которые закрывают главные задачи. Цены стартовые — мастер назовёт точную сумму до начала работы.</p>
+        </header>
+
+        <div class="services-layout">
+          <aside class="price-card" data-reveal aria-label="Коротко о ценах">
+            <span class="card-pole" aria-hidden="true"></span>
+            <p class="price-card-label">Мужская стрижка</p>
+            <p class="price-card-value"><span>от</span> 500 ₽</p>
+            <p class="price-card-text">Стартовая цена без скрытых доплат. Точную стоимость мастер назовёт до начала работы.</p>
+            <ul class="price-card-list">
+              <li>Оплата наличными или переводом</li>
+              <li>Бесплатная парковка у ТЦ</li>
+              <li>Wi-Fi, кофе и чай</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="#booking">Записаться онлайн</a>
+          </aside>
+
+          <div class="price-list" data-reveal>
+            <button class="price-row" type="button" data-service="haircut" aria-label="Выбрать услугу «Мужская стрижка», от 500 рублей">
+              <span class="price-info">
+                <span class="price-name">Мужская стрижка</span>
+                <span class="price-desc">Классическая или современная форма: обсудим пожелания и сделаем аккуратно.</span>
+              </span>
+              <span class="price-value"><small>от</small> 500 ₽</span>
+              <span class="price-go" aria-hidden="true"><span>Записаться</span><span class="price-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+            </button>
+
+            <button class="price-row" type="button" data-service="kids" aria-label="Выбрать услугу «Детская стрижка», от 400 рублей">
+              <span class="price-info">
+                <span class="price-name">Детская стрижка</span>
+                <span class="price-desc">Спокойно и аккуратно — без спешки и лишних уговоров.</span>
+              </span>
+              <span class="price-value"><small>от</small> 400 ₽</span>
+              <span class="price-go" aria-hidden="true"><span>Записаться</span><span class="price-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+            </button>
+
+            <button class="price-row" type="button" data-service="machine" aria-label="Выбрать услугу «Стрижка машинкой», от 350 рублей">
+              <span class="price-info">
+                <span class="price-name">Стрижка машинкой</span>
+                <span class="price-desc">Коротко и чисто: подберём длину или плавный переход.</span>
+              </span>
+              <span class="price-value"><small>от</small> 350 ₽</span>
+              <span class="price-go" aria-hidden="true"><span>Записаться</span><span class="price-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+            </button>
+
+            <button class="price-row" type="button" data-service="beard" aria-label="Выбрать услугу «Моделирование бороды и усов», от 400 рублей">
+              <span class="price-info">
+                <span class="price-name">Моделирование бороды и усов</span>
+                <span class="price-desc">Форма, чёткие контуры и аккуратная коррекция.</span>
+              </span>
+              <span class="price-value"><small>от</small> 400 ₽</span>
+              <span class="price-go" aria-hidden="true"><span>Записаться</span><span class="price-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+            </button>
+
+            <button class="price-row" type="button" data-service="combo" aria-label="Выбрать услугу «Комплекс Стрижка плюс Борода», от 800 рублей">
+              <span class="price-info">
+                <span class="price-name">Комплекс «Стрижка + Борода» <em class="price-tag">выгоднее вместе</em></span>
+                <span class="price-desc">Полный образ за один визит — стрижка и оформление бороды.</span>
+              </span>
+              <span class="price-value"><small>от</small> 800 ₽</span>
+              <span class="price-go" aria-hidden="true"><span>Записаться</span><span class="price-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+            </button>
+
+            <p class="price-note">Цены указаны «от» и зависят от длины волос и объёма работы. Актуальный прайс уточняйте у администратора.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual" data-reveal>
+            <span class="about-blob" aria-hidden="true"></span>
+            <span class="about-stripe" aria-hidden="true"></span>
+            <figure class="about-photo-main">
+              <img src="assets/img/work-hardpart.jpg" alt="Аккуратный переход и пробор — работа мастера BarberBro" width="800" height="1067">
+            </figure>
+            <figure class="about-photo-inset">
+              <img src="assets/img/work-beard.jpg" alt="Моделирование бороды и мужская стрижка в BarberBro" width="900" height="900">
+            </figure>
+            <a class="rating-card" href="https://2gis.ru/spb/firm/70000001054946444" target="_blank" rel="noopener noreferrer" aria-label="Рейтинг BarberBro на 2ГИС: 4,4, 25 оценок">
+              <strong>4,4</strong>
+              <span><b>рейтинг на 2ГИС</b><small>25 оценок</small></span>
+            </a>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow" data-reveal><span></span>Атмосфера</p>
+            <h2 id="aboutTitle" data-reveal>Заходите как к своим —<br>выходите как новый человек</h2>
+            <p class="about-lead" data-reveal>BarberBro — небольшой районный барбершоп в ТЦ «Юго-Запад». Без пафоса и навязанных процедур: только стрижка, борода и нормальное человеческое отношение.</p>
+
+            <div class="benefits">
+              <article class="benefit" data-reveal>
+                <span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11v8H9l-4 4v-4H4z"/><path d="M15 9h5v7h-2v3l-3-3h-4"/></svg></span>
+                <div><h3>Сначала слушаем</h3><p>Обсуждаем форму, длину и пожелания. Мастер предлагает решение, но последнее слово за вами.</p></div>
+              </article>
+              <article class="benefit" data-reveal>
+                <span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.5 12.5 20 4 11.5V4h7.5z"/><circle cx="8" cy="8" r="1.4" fill="currentColor" stroke="none"/></svg></span>
+                <div><h3>Цены без сюрпризов</h3><p>Мужская стрижка — от 500 ₽, комплекс с бородой — от 800 ₽. Стоимость называют до начала работы.</p></div>
+              </article>
+              <article class="benefit" data-reveal>
+                <span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+                <div><h3>Рядом и удобно</h3><p>5 минут пешком от «Юго-Западной», 1 этаж ТЦ и бесплатная парковка на 270 мест.</p></div>
+              </article>
+              <article class="benefit" data-reveal>
+                <span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 10h2a3 3 0 0 1 0 6h-2M8 3v3M12 3v3"/></svg></span>
+                <div><h3>Можно выдохнуть</h3><p>Бесплатный Wi-Fi, кофе или чай и уютная зона ожидания — если пришли раньше или с ребёнком.</p></div>
+              </article>
+            </div>
+
+            <div class="amenities" data-reveal>
+              <span class="amenities-label">Внутри</span>
+              <ul>
+                <li>Бесплатный Wi-Fi</li>
+                <li>Кофе и чай</li>
+                <li>Уютная зона ожидания</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking" aria-labelledby="bookingTitle">
+      <div class="container">
+        <div class="booking-shell" data-reveal>
+          <div class="booking-intro">
+            <p class="eyebrow"><span></span>Онлайн-запись</p>
+            <h2 id="bookingTitle">Забронируйте место в кресле</h2>
+            <p class="booking-lead">Выберите услугу, мастера и удобное время. Мы подготовим заявку — останется отправить её администратору в WhatsApp.</p>
+
+            <ol class="booking-steps">
+              <li><span>01</span><div><strong>Соберите заявку</strong><p>Услуга, мастер, дата и желаемое время.</p></div></li>
+              <li><span>02</span><div><strong>Проверьте детали</strong><p>Покажем всё в окне подтверждения.</p></div></li>
+              <li><span>03</span><div><strong>Отправьте в WhatsApp</strong><p>Администратор ответит и подтвердит бронь.</p></div></li>
+            </ol>
+
+            <div class="booking-call">
+              <span>Удобнее позвонить?</span>
+              <a href="tel:+79995294729">+7 999 529-47-29</a>
+              <small>Ежедневно с 11:00 до 21:00</small>
+            </div>
+          </div>
+
+          <div class="booking-card" id="bookingCard">
+            <div class="form-head">
+              <div>
+                <p class="form-kicker">Заявка на запись</p>
+                <h3>Когда вам удобно?</h3>
+              </div>
+              <span class="form-badge">предварительная заявка</span>
+            </div>
+
+            <form id="bookingForm" novalidate>
+              <div class="field">
+                <label class="field-label" for="serviceSelect">Услуга</label>
+                <div class="select-wrap">
+                  <select id="serviceSelect" name="service" required>
+                    <option value="haircut">Мужская стрижка</option>
+                    <option value="kids">Детская стрижка</option>
+                    <option value="machine">Стрижка машинкой</option>
+                    <option value="beard">Моделирование бороды и усов</option>
+                    <option value="combo">Комплекс «Стрижка + Борода»</option>
+                  </select>
+                </div>
+                <p class="field-hint" id="serviceHint">Стартовая цена — от 500 ₽. Точную стоимость мастер назовёт до начала.</p>
+              </div>
+
+              <fieldset class="field">
+                <legend class="field-label">Мастер</legend>
+                <div class="segmented master-options">
+                  <label><input class="sr-radio" type="radio" name="master" value="any" data-label="Любой мастер" checked><span>Любой мастер</span></label>
+                  <label><input class="sr-radio" type="radio" name="master" value="farxod" data-label="Фарход"><span>Фарход</span></label>
+                  <label><input class="sr-radio" type="radio" name="master" value="aziz" data-label="Азиз"><span>Азиз</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="field">
+                <legend class="field-label">Дата <span class="legend-note">по московскому времени</span></legend>
+                <div class="date-strip" id="dateStrip" aria-label="Выберите дату"></div>
+                <p class="field-error" id="dateError" hidden>Выберите дату визита.</p>
+              </fieldset>
+
+              <fieldset class="field" id="timeField">
+                <legend class="field-label">Время <span class="legend-note">желаемое, администратор подтвердит</span></legend>
+                <div class="time-grid" id="timeGrid" aria-label="Выберите время"></div>
+                <p class="field-error" id="timeError" hidden>Выберите удобное время — или позвоните нам.</p>
+              </fieldset>
+
+              <div class="form-grid-2">
+                <div class="field">
+                  <label class="field-label" for="nameInput">Имя</label>
+                  <input class="text-input" id="nameInput" name="name" type="text" autocomplete="given-name" placeholder="Как к вам обращаться" required minlength="2" maxlength="40" aria-describedby="nameError">
+                  <p class="field-error" id="nameError" hidden>Укажите имя — хотя бы 2 буквы.</p>
+                </div>
+                <div class="field">
+                  <label class="field-label" for="phoneInput">Телефон</label>
+                  <input class="text-input" id="phoneInput" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (999) 123-45-67" required aria-describedby="phoneError">
+                  <p class="field-error" id="phoneError" hidden>Введите телефон в формате +7 (999) 123-45-67.</p>
+                </div>
+              </div>
+
+              <div class="consent-wrap">
+                <div class="consent-row">
+                  <input type="checkbox" id="consent" name="consent" required aria-describedby="consentError">
+                  <label for="consent">Согласен на обработку персональных данных для записи.</label>
+                  <button type="button" class="text-link" id="privacyOpen">Как это работает</button>
+                </div>
+                <p class="field-error" id="consentError" hidden>Нужно согласие, чтобы продолжить.</p>
+              </div>
+
+              <button class="btn btn-primary btn-lg btn-block form-submit" type="submit">Перейти к подтверждению
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+              <p class="form-footnote">Это предварительная заявка: время подтвердит администратор в WhatsApp или по телефону.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="contacts" id="contacts" aria-labelledby="contactsTitle">
+    <div class="container">
+      <div class="contacts-grid">
+        <div class="contacts-main" data-reveal>
+          <p class="eyebrow"><span></span>Контакты</p>
+          <h2 id="contactsTitle">Ждём вас<br>на Юго-Западе</h2>
+          <p class="contacts-lead">ТЦ «Юго-Запад», 1 этаж. Пять минут пешком от метро или на машине — у ТЦ бесплатная парковка на 270 мест.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary btn-lg" href="https://wa.me/79995294729?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20BarberBro." target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+            <a class="btn btn-on-dark btn-lg" href="https://vk.ru/1barberbro" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+          </div>
+        </div>
+
+        <div class="contacts-info" data-reveal>
+          <div class="contact-block">
+            <span class="contact-label">Адрес</span>
+            <p class="contact-value">Санкт-Петербург,<br>проспект Маршала Жукова, 35, корп. 1<br>ТЦ «Юго-Запад», 1 этаж · Красносельский район</p>
+            <div class="contact-links">
+              <a href="https://2gis.ru/spb/firm/70000001054946444" target="_blank" rel="noopener noreferrer">Открыть в 2ГИС
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M11 6H6a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-5"/></svg>
+              </a>
+              <a href="https://2gis.ru/spb/directions/points/%7C30.224654%2C59.855931%3B70000001054946444" target="_blank" rel="noopener noreferrer">Построить маршрут
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M11 6H6a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-5"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-pair">
+            <div class="contact-block">
+              <span class="contact-label">График работы</span>
+              <p class="contact-value contact-hours">Ежедневно<br><strong>11:00–21:00</strong></p>
+            </div>
+            <div class="contact-block">
+              <span class="contact-label">Телефон</span>
+              <p class="contact-value"><a class="contact-phone" href="tel:+79995294729">+7 999 529-47-29</a></p>
+            </div>
+          </div>
+
+          <div class="contact-pair">
+            <div class="contact-block">
+              <span class="contact-label">Как добраться</span>
+              <p class="contact-text">м. «Юго-Западная» — 5 минут пешком. Бесплатная парковка на 270 мест у ТЦ.</p>
+            </div>
+            <div class="contact-block">
+              <span class="contact-label">В зале</span>
+              <p class="contact-text">Бесплатный Wi-Fi, кофе и чай, уютная зона ожидания. Оплата наличными или переводом.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="footer-top">
+          <a class="logo logo-footer" href="#top" aria-label="BarberBro — наверх">
+            <span class="logo-pole" aria-hidden="true"></span>
+            <span class="logo-text">BARBER<span>BRO</span></span>
+          </a>
+          <p class="footer-copy">© <span id="year">2026</span> BarberBro · Санкт-Петербург</p>
+        </div>
+        <div class="footer-bottom">
+          <p>Фото, рейтинг и отдельные данные — из карточки BarberBro на 2ГИС, актуальны на 30.12.2026.</p>
+          <p>Информация на сайте не является публичной офертой.</p>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <dialog class="modal" id="confirmDialog" aria-labelledby="confirmTitle" aria-describedby="confirmLead">
+    <div class="modal-card confirm-card">
+      <button class="modal-close" id="closeConfirm" type="button" aria-label="Закрыть окно подтверждения">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="modal-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.3 4.3L19 7"/></svg>
+      </div>
+      <p class="modal-kicker">Проверьте детали</p>
+      <h2 id="confirmTitle">Заявка почти готова</h2>
+      <p class="modal-lead" id="confirmLead">Всё верно? Отправьте заявку администратору в WhatsApp — он подтвердит время визита.</p>
+      <dl class="summary">
+        <div><dt>Услуга</dt><dd id="confirmService">—</dd></div>
+        <div><dt>Мастер</dt><dd id="confirmMaster">—</dd></div>
+        <div><dt>Дата</dt><dd id="confirmDate">—</dd></div>
+        <div><dt>Время</dt><dd id="confirmTime">—</dd></div>
+        <div><dt>Имя</dt><dd id="confirmName">—</dd></div>
+        <div><dt>Телефон</dt><dd id="confirmPhone">—</dd></div>
+        <div class="summary-total"><dt>Стоимость</dt><dd id="confirmPrice">—</dd></div>
+      </dl>
+      <a class="btn btn-primary btn-lg btn-block" id="waConfirm" href="https://wa.me/79995294729" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.7a8 8 0 0 1-11.8 7L4 20l1.4-4A8 8 0 1 1 20 11.7Z"/><path d="M9 9.2c.2 2.7 2.4 4.8 5.1 5.2l1-1.4 1.7.8c-.2 1.1-1.1 1.8-2.3 1.8-3.7-.2-6.6-3.1-6.8-6.8 0-1.1.7-2 1.8-2.2l.8 1.7z" fill="currentColor" stroke="none"/></svg>
+        Подтвердить в WhatsApp
+      </a>
+      <button class="btn btn-ghost btn-block" id="editBooking" type="button">Изменить заявку</button>
+      <p class="modal-note">Сообщение не отправится само: откроется WhatsApp с готовым текстом — нажмите «Отправить».</p>
+      <p class="modal-note modal-fallback" id="waFallback" hidden>WhatsApp не открылся? <a href="https://vk.ru/1barberbro" target="_blank" rel="noopener noreferrer">Напишите во ВКонтакте</a> или позвоните <a href="tel:+79995294729">+7 999 529-47-29</a>.</p>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="privacyDialog" aria-labelledby="privacyTitle">
+    <div class="modal-card privacy-card">
+      <button class="modal-close" id="closePrivacy" type="button" aria-label="Закрыть окно">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <p class="modal-kicker">Коротко и честно</p>
+      <h2 id="privacyTitle">Как обрабатываются данные</h2>
+      <p>Форма работает в вашем браузере: имя, телефон и параметры записи не отправляются на сервер и не сохраняются на сайте.</p>
+      <p>Когда вы нажимаете «Подтвердить в WhatsApp», открывается WhatsApp с готовым сообщением. Данные передаются администратору только после того, как вы сами отправите это сообщение.</p>
+      <p>До отправки сообщения заявка считается предварительной. Время визита подтверждает администратор в ответном сообщении или по телефону.</p>
+      <button class="btn btn-primary btn-block" id="privacyDone" type="button">Понятно</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
